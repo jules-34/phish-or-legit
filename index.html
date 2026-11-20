@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phish or Legit</title>
+<meta name="description" content="A fast game that trains teens to spot online scams: swipe each message as Scam or Legit and learn the red flags.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+
+  <section id="screen-start" class="screen on" aria-labelledby="t-start">
+    <div class="logo" aria-hidden="true">🎣</div>
+    <h1 id="t-start">Phish <span>or</span> Legit</h1>
+    <p class="lead">Messages are flying in. Some are real. Some are scams.<br>You have <b>15 seconds</b> for each one.</p>
+    <div class="howto">
+      <div><kbd>←</kbd> or swipe left <b class="bad">Scam</b></div>
+      <div><kbd>→</kbd> or swipe right <b class="good">Legit</b></div>
+    </div>
+    <div class="row">
+      <button id="btn-play" class="big">Play</button>
+      <button id="btn-daily" class="big ghost">Daily challenge</button>
+    </div>
+    <p class="best" id="best"></p>
+  </section>
+
+  <section id="screen-play" class="screen" aria-label="Game">
+    <header class="hud">
+      <div><span class="lbl">Score</span><b id="score">0</b></div>
+      <div><span class="lbl">Message</span><b id="count">1/12</b></div>
+      <div><span class="lbl">Streak</span><b id="streak">0</b></div>
+    </header>
+    <div class="timer" aria-hidden="true"><div id="timer-bar"></div></div>
+
+    <div class="stage">
+      <article id="card" class="card" tabindex="0" aria-live="polite">
+        <div class="card-top"><span id="channel" class="channel"></span><span id="from" class="from"></span></div>
+        <p id="text" class="text"></p>
+        <div class="stamp scam-stamp">SCAM</div>
+        <div class="stamp legit-stamp">LEGIT</div>
+      </article>
+    </div>
+
+    <div id="answer-row" class="row answers">
+      <button id="btn-scam" class="answer scam">✖ Scam</button>
+      <button id="btn-legit" class="answer legit">✅ Legit</button>
+    </div>
+
+    <div id="feedback" class="feedback" hidden aria-live="assertive">
+      <p id="fb-title" class="fb-title"></p>
+      <p id="fb-why" class="fb-why"></p>
+      <button id="btn-next" class="big">Next <kbd>Enter</kbd></button>
+    </div>
+  </section>
+
+  <section id="screen-end" class="screen" aria-labelledby="t-end">
+    <h2 id="t-end">Your scam radar</h2>
+    <div class="final"><b id="final-score">0</b><span>points</span></div>
+    <p id="final-acc" class="lead"></p>
+    <div id="skills" class="skills"></div>
+    <div id="tip" class="tip"></div>
+    <div class="row">
+      <button id="btn-again" class="big">Play again</button>
+      <button id="btn-copy" class="big ghost">Copy my result</button>
+    </div>
+  </section>
+
+</main>
+<footer class="foot">Made for GenHacks 2026 · No data leaves your browser</footer>
+<script src="messages.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
