@@ -316,7 +316,7 @@ p { margin: 0 0 1em; }
 .about-photo .years { position: absolute; right: -18px; bottom: 32px; background: var(--orange); color: var(--black); border-radius: var(--radius); padding: 18px 22px; box-shadow: var(--shadow-lg); text-align: left; animation: bob 5s ease-in-out infinite; }
 @keyframes bob { 50% { transform: translateY(-8px); } }
 .about-photo .years b { display: block; font-size: 2.4rem; line-height: 1; font-weight: 800; font-variant-numeric: tabular-nums; }
-.about-photo .years span { font-family: var(--font-text); font-weight: 600; font-size: .9rem; }
+.about-photo .years .years-label { display: block; margin-bottom: 4px; font-family: var(--font-text); font-weight: 600; font-size: .9rem; }
 .signature { font-family: var(--font-title); font-weight: 700; color: var(--black); margin-top: 8px; }
 
 /* ---------- Zone */

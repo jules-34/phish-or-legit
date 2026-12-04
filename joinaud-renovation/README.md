@@ -38,6 +38,6 @@ Les valeurs provisoires des mentions légales sont surlignées en jaune (classe 
 
 ## Règles éditoriales
 
-- Ne citer aucune entreprise ou structure antérieure : uniquement « artisan depuis 2003 », « plus de 20 ans de métier ».
+- Ne citer aucune entreprise ou structure antérieure : uniquement « artisans depuis 2003 » (équipe de deux), « plus de 20 ans de métier ».
 - Ne pas afficher « RGE » ni promettre MaPrimeRénov'/CEE tant que le label n'est pas obtenu.
 - Ne jamais publier le nom ou l'adresse d'un client sans son accord écrit.
