@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "site"
-MIME = {".png": "image/png", ".webp": "image/webp", ".woff2": "font/woff2"}
+MIME = {".png": "image/png", ".webp": "image/webp", ".woff2": "font/woff2", ".svg": "image/svg+xml"}
 
 
 def data_uri(path: Path) -> str:
@@ -26,6 +26,8 @@ html = html.replace('<link rel="stylesheet" href="assets/css/style.css">', f"<st
 html = html.replace('<script src="assets/js/main.js" defer></script>', f"<script>\n{js}\n</script>")
 html = re.sub(r'\s*<source srcset="assets/img/[^"]+" type="image/webp">', "", html)
 
+html = re.sub(r'assets/img/realisations/([\w-]+\.svg)',
+              lambda m: data_uri(SITE / "assets/img/realisations" / m.group(1)), html)
 logo = data_uri(SITE / "assets/img/logo-jnd.webp")
 html = html.replace("assets/img/logo-jnd.png", logo)
 html = html.replace("assets/img/favicon-32.png", data_uri(SITE / "assets/img/favicon-32.png"))

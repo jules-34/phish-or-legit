@@ -337,6 +337,7 @@ p { margin: 0 0 1em; }
 .ba-before .placeholder-text { left: 25%; }
 .ba-after .placeholder-text { left: 75%; }
 .project-body { padding: 20px 22px 24px; }
+.illus-note { margin: 16px 0 0; font-size: .82rem; color: var(--muted); font-style: italic; }
 .project-body h3 { margin-bottom: 6px; }
 .project-meta { color: var(--muted); font-size: .9rem; margin: 0; }
 

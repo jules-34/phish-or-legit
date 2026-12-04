@@ -28,7 +28,7 @@ Pour tester en local : `cd site && python3 -m http.server`, puis ouvrir http://l
 | SIRET, n° de TVA | mentions-legales.html | « En cours d'attribution » |
 | Assurance décennale / RC Pro | mentions-legales.html | « Références en cours de mise à jour » |
 | Hébergeur, médiateur de la consommation | mentions-legales.html | À compléter |
-| Photos de chantiers (avant/après) | index.html, section Réalisations | Encadrés « Photo à venir » |
+| Photos de chantiers (avant/après) | index.html, section Réalisations | Illustrations fictives (assets/img/realisations, tools/illustrations.py), signalées comme telles sur la page |
 | Photo de Florent Joinaud | index.html, section À propos | Encadré « Photo à venir » |
 | Avis Google | index.html, section Réalisations | Encadré d'attente |
 | Nom de domaine | balises canonical et données structurées | joinaud-renovation.fr |
