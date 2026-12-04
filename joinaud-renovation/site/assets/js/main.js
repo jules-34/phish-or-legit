@@ -39,15 +39,13 @@
   }
 
   /* ---------- Défilement : barre de progression, en-tête compact, retour en haut,
-     bouton mobile, menu actif, ligne des lots */
+     bouton mobile, menu actif */
   var progress = $(".scroll-progress span");
   var header = $(".site-header");
   var toTop = $(".to-top");
   var cta = $(".mobile-cta");
   var hero = $(".hero");
   var contact = $("#contact");
-  var lots = $(".lots");
-  var lotItems = lots ? $$("li:not(.lots-head)", lots) : [];
   var navLinks = $$('.main-nav a[href^="#"]');
   var sections = navLinks.map(function (a) { return $(a.getAttribute("href")); });
 
@@ -74,19 +72,7 @@
       if (s && s.getBoundingClientRect().top < window.innerHeight * 0.35) current = i;
     });
     navLinks.forEach(function (a, i) { a.classList.toggle("active", i === current); });
-
-    // Lots : la ligne orange avance avec le défilement et allume les étapes
-    if (lots && !reduce) {
-      var r = lots.getBoundingClientRect();
-      var start = window.innerHeight * 0.85, end = window.innerHeight * 0.35;
-      var lp = (start - r.top) / (r.height + start - end);
-      lp = Math.max(0, Math.min(1, lp));
-      lots.style.setProperty("--lp", lp.toFixed(3));
-      var n = lotItems.length;
-      lotItems.forEach(function (li, i) { li.classList.toggle("on", lp >= (i + 0.5) / n || lp >= 0.999); });
-    }
   }
-  if (reduce) lotItems.forEach(function (li) { li.classList.add("on"); });
   var ticking = false;
   window.addEventListener("scroll", function () {
     if (!ticking) { ticking = true; requestAnimationFrame(function () { onScroll(); ticking = false; }); }

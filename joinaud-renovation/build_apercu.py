@@ -26,7 +26,7 @@ html = html.replace('<link rel="stylesheet" href="assets/css/style.css">', f"<st
 html = html.replace('<script src="assets/js/main.js" defer></script>', f"<script>\n{js}\n</script>")
 html = re.sub(r'\s*<source srcset="assets/img/[^"]+" type="image/webp">', "", html)
 
-html = re.sub(r'assets/img/realisations/([\w-]+\.svg)',
+html = re.sub(r'assets/img/realisations/([\w-]+\.(?:svg|webp))',
               lambda m: data_uri(SITE / "assets/img/realisations" / m.group(1)), html)
 logo = data_uri(SITE / "assets/img/logo-jnd.webp")
 html = html.replace("assets/img/logo-jnd.png", logo)
