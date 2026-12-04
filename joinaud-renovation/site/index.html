@@ -20,6 +20,7 @@
   <link rel="preload" href="assets/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
 
   <!-- Données structurées pour Google. Téléphone et SIRET à ajouter dès qu'ils sont vérifiés. -->
   <script type="application/ld+json">
@@ -43,6 +44,17 @@
     "areaServed": ["Chalon-sur-Saône", "Givry", "Buxy", "Saint-Marcel", "Saint-Germain-lès-Buxy", "Saint-Désert", "Jambles", "Côte chalonnaise"]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Le devis est-il gratuit ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Le devis est gratuit et sans engagement. Il est établi après une visite chez vous, et détaillé lot par lot." } },
+      { "@type": "Question", "name": "Pouvez-vous prendre en charge toute la rénovation ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Joinaud Rénovation réalise la démolition, la plâtrerie, l'isolation, l'électricité, la plomberie, les sols et murs et la peinture, avec un seul interlocuteur." } },
+      { "@type": "Question", "name": "Quelle TVA s'applique à mes travaux ?", "acceptedAnswer": { "@type": "Answer", "text": "Pour un logement de plus de 2 ans, la TVA peut être de 10 % sur les travaux de rénovation et de 5,5 % sur l'isolation, sous conditions d'éligibilité vérifiées lors du devis." } }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -51,6 +63,9 @@
   <defs>
     <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4 12.5l5 5L20 6.5"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></g></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
@@ -67,10 +82,14 @@
     <symbol id="i-peinture" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="5" y="4" width="20" height="8" rx="2"/><path d="M25 8h3v7H16v4"/><rect x="13.5" y="19" width="5" height="9" rx="1.5"/></g></symbol>
     <symbol id="i-sols" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 22l13-7 13 7-13 7z"/><path d="M9.5 18.5l13 7M22.5 18.5l-13 7"/><path d="M16 4v7M12.5 7.5L16 11l3.5-3.5"/></g></symbol>
     <symbol id="i-house" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 15L16 5l12 10"/><path d="M8 13v14h16V13"/><path d="M13 27v-7h6v7"/></g></symbol>
+    <symbol id="i-bath" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16h24v3a7 7 0 0 1-7 7H11a7 7 0 0 1-7-7z"/><path d="M8 16V7a3 3 0 0 1 6 0M10 26l-1 3M22 26l1 3"/></g></symbol>
+    <symbol id="i-attic" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 26L16 5l13 21z"/><path d="M11 26v-6h10v6M9 20h14"/></g></symbol>
+    <symbol id="i-sofa" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M7 15V10a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5"/><path d="M4 15a2 2 0 0 1 4 0v3h16v-3a2 2 0 0 1 4 0v8H4z"/><path d="M7 23v3M25 23v3"/></g></symbol>
   </defs>
 </svg>
 
 <a class="skip-link" href="#contenu">Aller au contenu</a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
 
 <header class="site-header">
   <div class="container header-inner">
@@ -85,13 +104,13 @@
       <ul>
         <li><a href="#renovation-complete">Rénovation complète</a></li>
         <li><a href="#services">Services</a></li>
+        <li><a href="#projet">Votre projet</a></li>
         <li><a href="#realisations">Réalisations</a></li>
         <li><a href="#a-propos">À propos</a></li>
         <li><a href="#zone">Zone</a></li>
-        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <a class="btn btn-primary header-cta" href="#contact">Devis gratuit</a>
+    <a class="btn btn-primary header-cta magnetic" href="#contact">Devis gratuit</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">
       <span class="visually-hidden">Ouvrir le menu</span>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -103,29 +122,46 @@
 
   <!-- ============ HERO ============ -->
   <section class="hero" id="accueil">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+      <span class="hero-grid"></span>
+    </div>
     <div class="container hero-inner">
-      <div>
-        <span class="kicker">Artisan rénovation · Rosey (71)</span>
-        <h1>Rénovation complète de maison <span class="accent">près de Chalon-sur-Saône</span></h1>
-        <p class="hero-lead">Un seul artisan pour toute votre rénovation, de la démolition à la peinture. Plus de 20&nbsp;ans de métier au service des maisons de la Côte chalonnaise.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact">Demander un devis gratuit <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-ghost" href="#services">Voir nos métiers</a>
+      <div class="hero-text">
+        <span class="kicker anim-in" style="--d:0">Artisan rénovation · Rosey (71)</span>
+        <h1 class="anim-in" style="--d:1">Rénovation complète de maison <span class="accent">près de Chalon-sur-Saône</span></h1>
+        <p class="rotator-line anim-in" style="--d:2">
+          <span class="visually-hidden">Nos métiers : démolition, plâtrerie, isolation, électricité, plomberie, sols et murs, peinture.</span>
+          <span aria-hidden="true">Votre artisan pour <span class="rotator" data-words="la rénovation complète|la plâtrerie et les cloisons|l'isolation des combles|l'électricité|la plomberie|votre salle de bain|la peinture">la rénovation complète</span><span class="caret"></span></span>
+        </p>
+        <p class="hero-lead anim-in" style="--d:3">Un seul artisan, de la démolition à la peinture. Plus de 20&nbsp;ans de métier au service des maisons de la Côte chalonnaise.</p>
+        <div class="hero-actions anim-in" style="--d:4">
+          <a class="btn btn-primary magnetic" href="#contact">Demander un devis gratuit <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="#projet">Composer mon projet</a>
         </div>
       </div>
-      <picture class="hero-visual">
-        <source srcset="assets/img/logo-jnd.webp" type="image/webp">
-        <img class="hero-logo" src="assets/img/logo-jnd.png" alt="Logo Rénovation JND" width="360" height="368">
-      </picture>
+      <div class="hero-visual anim-in" style="--d:2">
+        <div class="orbit" aria-hidden="true">
+          <span class="orbit-badge ob1"><svg><use href="#i-platre"/></svg></span>
+          <span class="orbit-badge ob2"><svg><use href="#i-elec"/></svg></span>
+          <span class="orbit-badge ob3"><svg><use href="#i-isolation"/></svg></span>
+          <span class="orbit-badge ob4"><svg><use href="#i-plomberie"/></svg></span>
+        </div>
+        <picture class="tilt">
+          <source srcset="assets/img/logo-jnd.webp" type="image/webp">
+          <img class="hero-logo" src="assets/img/logo-jnd.png" alt="Logo Rénovation JND" width="360" height="368">
+        </picture>
+      </div>
     </div>
+    <a class="scroll-hint" href="#chiffres" aria-label="Faire défiler vers la suite"><span></span></a>
   </section>
 
-  <div class="trust-bar">
+  <div class="trust-bar" id="chiffres">
     <ul class="container trust-list">
-      <li><svg aria-hidden="true"><use href="#i-medal"/></svg><span><strong>20+ ans</strong><br>de métier</span></li>
-      <li><svg aria-hidden="true"><use href="#i-layers"/></svg><span><strong>7 métiers</strong><br>coordonnés</span></li>
-      <li><svg aria-hidden="true"><use href="#i-doc"/></svg><span><strong>Devis</strong><br>détaillé par lot</span></li>
-      <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span><strong>Local</strong><br>basé à Rosey</span></li>
+      <li class="reveal" style="--d:0"><svg aria-hidden="true"><use href="#i-medal"/></svg><span><strong><span class="count" data-count="20">20</span>+ ans</strong><br>de métier</span></li>
+      <li class="reveal" style="--d:1"><svg aria-hidden="true"><use href="#i-layers"/></svg><span><strong><span class="count" data-count="7">7</span> métiers</strong><br>coordonnés</span></li>
+      <li class="reveal" style="--d:2"><svg aria-hidden="true"><use href="#i-doc"/></svg><span><strong><span class="count" data-count="1">1</span> seul devis</strong><br>détaillé par lot</span></li>
+      <li class="reveal" style="--d:3"><svg aria-hidden="true"><use href="#i-pin"/></svg><span><strong>≈ <span class="count" data-count="30">30</span> km</strong><br>autour de Rosey</span></li>
     </ul>
   </div>
 
@@ -137,14 +173,15 @@
         <h2>Un seul interlocuteur, du premier coup de masse à la dernière couche de peinture</h2>
         <p>Rénover une maison, c'est souvent coordonner cinq ou six entreprises, des plannings qui se chevauchent et des responsabilités floues. Avec Joinaud Rénovation, vous avez un seul artisan qui prend en charge tous les lots et les enchaîne dans le bon ordre.</p>
         <ul class="check-list">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Un planning maîtrisé :</strong> chaque corps de métier arrive au bon moment, sans temps mort entre deux entreprises.</span></li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Un devis clair :</strong> organisé lot par lot, avec les matériaux, les marques et les quantités.</span></li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Un seul responsable :</strong> la même personne du chiffrage à la réception des travaux.</span></li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Des matériaux de marque :</strong> Placo, Knauf Insulation, Schneider Electric…</span></li>
+          <li class="reveal" style="--d:1"><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Un planning maîtrisé :</strong> chaque corps de métier arrive au bon moment, sans temps mort entre deux entreprises.</span></li>
+          <li class="reveal" style="--d:2"><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Un devis clair :</strong> organisé lot par lot, avec les matériaux, les marques et les quantités.</span></li>
+          <li class="reveal" style="--d:3"><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Un seul responsable :</strong> la même personne du chiffrage à la réception des travaux.</span></li>
+          <li class="reveal" style="--d:4"><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Des matériaux de marque :</strong> Placo, Knauf Insulation, Schneider Electric…</span></li>
         </ul>
-        <a class="btn btn-dark" href="#contact">Parler de mon projet <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-dark magnetic" href="#contact">Parler de mon projet <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
-      <ol class="lots reveal" aria-label="Les étapes d'une rénovation complète">
+      <!-- La ligne orange se remplit et les lots s'allument au fil du défilement -->
+      <ol class="lots" aria-label="Les étapes d'une rénovation complète">
         <li class="lots-head"><span class="lots-title">Votre chantier, lot après lot</span></li>
         <li><span>Démolition et déposes<small>Dépose, tri, évacuation en déchetterie</small></span></li>
         <li><span>Plâtrerie et cloisons<small>Doublages, cloisons, faux plafonds</small></span></li>
@@ -153,6 +190,7 @@
         <li><span>Plomberie<small>Alimentations et évacuations</small></span></li>
         <li><span>Sols et murs<small>Ragréage, parquet, carrelage, faïence</small></span></li>
         <li><span>Peinture<small>Préparation et finitions</small></span></li>
+        <li class="lots-end"><span>Réception de votre chantier</span></li>
       </ol>
     </div>
   </section>
@@ -166,60 +204,97 @@
         <p>Chaque métier peut être réalisé seul, ou intégré à une rénovation complète coordonnée de A à Z.</p>
       </div>
       <div class="services-grid">
-        <article class="service-card reveal">
+        <article class="service-card reveal tilt-card" style="--d:0">
           <div class="service-icon"><svg aria-hidden="true"><use href="#i-demolition"/></svg></div>
           <h3>Démolition et déposes</h3>
           <p>Dépose des cloisons, de l'électricité, de la plomberie et du chauffage existants. Tri, évacuation en déchetterie et nettoyage.</p>
           <div class="tags"><span class="tag">Dépose</span><span class="tag">Évacuation</span></div>
         </article>
-        <article class="service-card reveal">
+        <article class="service-card reveal tilt-card" style="--d:1">
           <div class="service-icon"><svg aria-hidden="true"><use href="#i-platre"/></svg></div>
           <h3>Plâtrerie, cloisons, faux plafonds</h3>
           <p>Doublage des murs, cloisons sur ossature métallique, plaques standard ou hydro, faux plafonds, bandes et joints, blocs-portes.</p>
           <div class="tags"><span class="tag">Placo</span><span class="tag">BA13</span><span class="tag">Faux plafonds</span></div>
         </article>
-        <article class="service-card reveal">
+        <article class="service-card reveal tilt-card" style="--d:2">
           <div class="service-icon"><svg aria-hidden="true"><use href="#i-isolation"/></svg></div>
           <h3>Isolation thermique et acoustique</h3>
           <p>Isolation des murs, des cloisons et des combles en laine minérale, jusqu'à R&nbsp;=&nbsp;7,5 en combles. Plus de confort, moins de dépenses.</p>
           <div class="tags"><span class="tag">Combles</span><span class="tag">Murs</span><span class="tag">Acoustique</span></div>
         </article>
-        <article class="service-card reveal">
+        <article class="service-card reveal tilt-card" style="--d:3">
           <div class="service-icon"><svg aria-hidden="true"><use href="#i-elec"/></svg></div>
           <h3>Électricité</h3>
           <p>Installation complète ou rénovation : tableau électrique, prises, éclairage, réseau multimédia, volets roulants, mise en service.</p>
           <div class="tags"><span class="tag">Tableau</span><span class="tag">GTL</span><span class="tag">Schneider</span></div>
         </article>
-        <article class="service-card reveal">
+        <article class="service-card reveal tilt-card" style="--d:0">
           <div class="service-icon"><svg aria-hidden="true"><use href="#i-plomberie"/></svg></div>
           <h3>Plomberie</h3>
           <p>Alimentations en eau en multicouche, évacuations, raccordement des équipements de cuisine et de salle de bain.</p>
           <div class="tags"><span class="tag">Multicouche</span><span class="tag">Évacuations</span></div>
         </article>
-        <article class="service-card reveal">
+        <article class="service-card reveal tilt-card" style="--d:1">
           <div class="service-icon"><svg aria-hidden="true"><use href="#i-sols"/></svg></div>
           <h3>Sols et murs</h3>
           <p>Ragréage, pose de parquet, carrelage, faïence et étanchéité de douche. Votre salle de bain et vos sols, prêts à vivre.</p>
           <div class="tags"><span class="tag">Parquet</span><span class="tag">Carrelage</span><span class="tag">Salle de bain</span></div>
         </article>
-        <article class="service-card reveal">
+        <article class="service-card reveal tilt-card" style="--d:2">
           <div class="service-icon"><svg aria-hidden="true"><use href="#i-peinture"/></svg></div>
           <h3>Peinture</h3>
           <p>Ratissage, rebouchage et mise en peinture des plafonds, des murs et des boiseries, avec des finitions soignées.</p>
           <div class="tags"><span class="tag">Murs</span><span class="tag">Plafonds</span><span class="tag">Boiseries</span></div>
         </article>
-        <article class="service-card highlight reveal">
+        <article class="service-card highlight reveal tilt-card" style="--d:3">
           <div class="service-icon"><svg aria-hidden="true"><use href="#i-house"/></svg></div>
           <h3>Rénovation complète</h3>
           <p>Tous ces métiers réunis pour rénover une maison ou un appartement entier, avec un seul devis et un seul interlocuteur.</p>
-          <a class="btn btn-primary" href="#contact">Devis gratuit</a>
+          <a class="btn btn-primary" href="#projet">Composer mon projet</a>
         </article>
       </div>
     </div>
   </section>
 
+  <!-- ============ COMPOSEUR DE PROJET ============ -->
+  <section class="section section-dark composer-section" id="projet">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Votre projet</span>
+        <h2>Composez votre projet en un clic</h2>
+        <p>Choisissez ce que vous voulez rénover : vous voyez tout de suite les métiers concernés, et votre demande de devis est pré-remplie.</p>
+      </div>
+      <div class="composer reveal">
+        <div class="composer-choices" role="group" aria-label="Type de projet">
+          <button type="button" class="pchip" data-project="maison" aria-pressed="false"><svg aria-hidden="true"><use href="#i-house"/></svg>Maison entière</button>
+          <button type="button" class="pchip" data-project="sdb" aria-pressed="false"><svg aria-hidden="true"><use href="#i-bath"/></svg>Salle de bain</button>
+          <button type="button" class="pchip" data-project="combles" aria-pressed="false"><svg aria-hidden="true"><use href="#i-attic"/></svg>Combles</button>
+          <button type="button" class="pchip" data-project="piece" aria-pressed="false"><svg aria-hidden="true"><use href="#i-sofa"/></svg>Pièce à vivre</button>
+          <button type="button" class="pchip" data-project="isolation" aria-pressed="false"><svg aria-hidden="true"><use href="#i-isolation"/></svg>Isolation</button>
+          <button type="button" class="pchip" data-project="elec" aria-pressed="false"><svg aria-hidden="true"><use href="#i-elec"/></svg>Électricité</button>
+        </div>
+        <div class="composer-board">
+          <div class="composer-tiles">
+            <div class="ltile" data-lot="demolition"><svg aria-hidden="true"><use href="#i-demolition"/></svg><span>Démolition</span></div>
+            <div class="ltile" data-lot="platrerie"><svg aria-hidden="true"><use href="#i-platre"/></svg><span>Plâtrerie</span></div>
+            <div class="ltile" data-lot="isolation"><svg aria-hidden="true"><use href="#i-isolation"/></svg><span>Isolation</span></div>
+            <div class="ltile" data-lot="electricite"><svg aria-hidden="true"><use href="#i-elec"/></svg><span>Électricité</span></div>
+            <div class="ltile" data-lot="plomberie"><svg aria-hidden="true"><use href="#i-plomberie"/></svg><span>Plomberie</span></div>
+            <div class="ltile" data-lot="sols"><svg aria-hidden="true"><use href="#i-sols"/></svg><span>Sols et murs</span></div>
+            <div class="ltile" data-lot="peinture"><svg aria-hidden="true"><use href="#i-peinture"/></svg><span>Peinture</span></div>
+          </div>
+          <div class="composer-summary">
+            <p class="composer-count" aria-live="polite"><b class="cnum">0</b> <span class="clabel">métier mobilisé</span></p>
+            <p class="composer-text">Sélectionnez un ou plusieurs projets ci-dessus.</p>
+            <a class="btn btn-primary magnetic composer-go is-disabled" href="#contact" aria-disabled="true">Demander un devis pour ce projet <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ MÉTHODE ============ -->
-  <section class="section section-dark" id="methode">
+  <section class="section" id="methode">
     <div class="container">
       <div class="section-head center reveal">
         <span class="eyebrow">Comment ça se passe</span>
@@ -227,17 +302,17 @@
         <p>Une méthode simple, pour savoir à chaque instant où en est votre chantier.</p>
       </div>
       <ol class="steps">
-        <li class="step reveal"><h3>Visite</h3><p>On se rencontre chez vous pour comprendre votre projet et prendre les mesures.</p></li>
-        <li class="step reveal"><h3>Devis détaillé</h3><p>Un devis gratuit, lot par lot, avec matériaux, quantités et prix.</p></li>
-        <li class="step reveal"><h3>Planning</h3><p>Une date de démarrage et l'enchaînement des travaux, fixés ensemble.</p></li>
-        <li class="step reveal"><h3>Travaux</h3><p>Un seul artisan coordonne tous les lots, chantier propre au quotidien.</p></li>
-        <li class="step reveal"><h3>Réception</h3><p>On fait le tour du chantier ensemble avant la remise des clés.</p></li>
+        <li class="step reveal" style="--d:0"><span class="step-num">01</span><h3>Visite</h3><p>On se rencontre chez vous pour comprendre votre projet et prendre les mesures.</p></li>
+        <li class="step reveal" style="--d:1"><span class="step-num">02</span><h3>Devis détaillé</h3><p>Un devis gratuit, lot par lot, avec matériaux, quantités et prix.</p></li>
+        <li class="step reveal" style="--d:2"><span class="step-num">03</span><h3>Planning</h3><p>Une date de démarrage et l'enchaînement des travaux, fixés ensemble.</p></li>
+        <li class="step reveal" style="--d:3"><span class="step-num">04</span><h3>Travaux</h3><p>Un seul artisan coordonne tous les lots, chantier propre au quotidien.</p></li>
+        <li class="step reveal" style="--d:4"><span class="step-num">05</span><h3>Réception</h3><p>On fait le tour du chantier ensemble avant la remise des clés.</p></li>
       </ol>
     </div>
   </section>
 
   <!-- ============ DEVIS TRANSPARENT ============ -->
-  <section class="section" id="devis">
+  <section class="section section-alt" id="devis">
     <div class="container split">
       <div class="reveal">
         <span class="eyebrow">Un devis transparent</span>
@@ -266,7 +341,7 @@
   </section>
 
   <!-- ============ RÉALISATIONS ============ -->
-  <section class="section section-alt" id="realisations">
+  <section class="section" id="realisations">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">Réalisations</span>
@@ -275,7 +350,7 @@
       </div>
       <!-- À REMPLACER : mettre les vraies photos dans chaque .ba-layer (balise <img>) et compléter les légendes -->
       <div class="projects">
-        <article class="project reveal">
+        <article class="project reveal" style="--d:0">
           <div class="ba">
             <div class="ba-layer ba-before"><span class="placeholder-text">PHOTO AVANT<br>À VENIR</span></div>
             <div class="ba-layer ba-after"><span class="placeholder-text">PHOTO APRÈS<br>À VENIR</span></div>
@@ -285,7 +360,7 @@
           </div>
           <div class="project-body"><h3>Rénovation complète d'une maison</h3><p class="project-meta">Côte chalonnaise · lots coordonnés</p></div>
         </article>
-        <article class="project reveal">
+        <article class="project reveal" style="--d:1">
           <div class="ba">
             <div class="ba-layer ba-before"><span class="placeholder-text">PHOTO AVANT<br>À VENIR</span></div>
             <div class="ba-layer ba-after"><span class="placeholder-text">PHOTO APRÈS<br>À VENIR</span></div>
@@ -295,7 +370,7 @@
           </div>
           <div class="project-body"><h3>Salle de bain</h3><p class="project-meta">Plomberie, faïence, étanchéité de douche</p></div>
         </article>
-        <article class="project reveal">
+        <article class="project reveal" style="--d:2">
           <div class="ba">
             <div class="ba-layer ba-before"><span class="placeholder-text">PHOTO AVANT<br>À VENIR</span></div>
             <div class="ba-layer ba-after"><span class="placeholder-text">PHOTO APRÈS<br>À VENIR</span></div>
@@ -310,16 +385,16 @@
       <!-- À REMPLACER : widget des avis Google une fois la fiche créée -->
       <div class="reviews-placeholder reveal">
         <div>
-          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="stars" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
           <p>Les avis Google de nos clients s'afficheront ici très bientôt.</p>
         </div>
-        <a class="btn btn-dark" href="#contact">Confier mon projet</a>
+        <a class="btn btn-dark magnetic" href="#contact">Confier mon projet</a>
       </div>
     </div>
   </section>
 
   <!-- ============ TVA ============ -->
-  <section class="section" style="padding-bottom:0">
+  <section class="section section-tight">
     <div class="container">
       <div class="vat reveal">
         <div class="vat-rates">
@@ -331,7 +406,7 @@
           <p>Pour les logements de plus de 2 ans, les travaux de rénovation peuvent bénéficier d'une TVA à 10&nbsp;%, et les travaux d'isolation d'une TVA à 5,5&nbsp;%.</p>
           <small>Sous réserve des conditions légales d'éligibilité de votre chantier, vérifiées lors du devis.</small>
         </div>
-        <a class="btn btn-dark" href="#contact">Vérifier mon projet</a>
+        <a class="btn btn-dark magnetic" href="#contact">Vérifier mon projet</a>
       </div>
     </div>
   </section>
@@ -342,7 +417,7 @@
       <!-- À REMPLACER : photo de Florent Joinaud sur un chantier -->
       <div class="about-photo reveal">
         <span>PHOTO DE FLORENT<br>SUR CHANTIER À VENIR</span>
-        <div class="years"><b>2003</b><span>artisan depuis</span></div>
+        <div class="years"><b><span class="count" data-count="2003" data-from="1980">2003</span></b><span>artisan depuis</span></div>
       </div>
       <div class="reveal">
         <span class="eyebrow">Qui sommes-nous</span>
@@ -361,45 +436,91 @@
         <span class="eyebrow">Zone d'intervention</span>
         <h2>Nous intervenons dans toute la Côte chalonnaise</h2>
         <p>Basés à Rosey, nous intervenons à Chalon-sur-Saône et dans les communes alentour, dans un rayon d'environ 30 km. Votre commune n'est pas dans la liste ? Contactez-nous.</p>
-        <ul class="chips">
-          <li class="main">Chalon-sur-Saône</li>
-          <li>Givry</li><li>Buxy</li><li>Saint-Marcel</li><li>Rosey</li>
-          <li>Saint-Germain-lès-Buxy</li><li>Saint-Désert</li><li>Jambles</li><li>Sassangy</li>
-          <li>Villeneuve-en-Montagne</li><li>Grand Chalon</li>
-        </ul>
+        <a class="btn btn-primary magnetic" href="#contact">Vérifier ma commune <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="zone-map reveal">
         <svg viewBox="0 0 400 400" role="img" aria-label="Schéma de la zone d'intervention autour de Rosey">
+          <defs>
+            <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#f66706" stop-opacity="0"/>
+              <stop offset="1" stop-color="#f66706" stop-opacity=".35"/>
+            </linearGradient>
+          </defs>
           <circle cx="200" cy="200" r="168" fill="rgba(246,103,6,.06)" stroke="rgba(246,103,6,.5)" stroke-width="1.5" stroke-dasharray="6 6"/>
           <circle cx="200" cy="200" r="118" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
           <circle cx="200" cy="200" r="58" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
+          <g class="radar-sweep"><path d="M200 200 L368 200 A168 168 0 0 0 318.8 81.2 Z" fill="url(#sweep)"/></g>
           <text x="200" y="24" text-anchor="middle" fill="#f66706" font-family="Montserrat, sans-serif" font-weight="700" font-size="13">≈ 30 km</text>
           <g fill="#bdbdbd" font-family="Inter, sans-serif" font-size="13">
-            <circle cx="276" cy="140" r="6" fill="#fff"/><text x="300" y="124" fill="#fff" font-weight="600" text-anchor="middle">Chalon-sur-Saône</text>
-            <circle cx="322" cy="162" r="4" fill="#bdbdbd"/><text x="306" y="184">Saint-Marcel</text>
-            <circle cx="214" cy="130" r="4" fill="#bdbdbd"/><text x="190" y="118">Givry</text>
-            <circle cx="170" cy="150" r="4" fill="#bdbdbd"/><text x="98" y="146">Jambles</text>
-            <circle cx="160" cy="186" r="4" fill="#bdbdbd"/><text x="66" y="190">Saint-Désert</text>
-            <circle cx="196" cy="262" r="4" fill="#bdbdbd"/><text x="150" y="284">Buxy</text>
-            <circle cx="246" cy="262" r="4" fill="#bdbdbd"/><text x="226" y="290">St-Germain-lès-Buxy</text>
-            <circle cx="140" cy="250" r="4" fill="#bdbdbd"/><text x="64" y="254">Sassangy</text>
+            <circle class="ping" cx="276" cy="140" r="6" fill="#fff"/><text x="300" y="124" fill="#fff" font-weight="600" text-anchor="middle">Chalon-sur-Saône</text>
+            <circle class="ping" cx="322" cy="162" r="4" fill="#bdbdbd" style="--pd:.6s"/><text x="306" y="184">Saint-Marcel</text>
+            <circle class="ping" cx="214" cy="130" r="4" fill="#bdbdbd" style="--pd:1.2s"/><text x="190" y="118">Givry</text>
+            <circle class="ping" cx="170" cy="150" r="4" fill="#bdbdbd" style="--pd:1.8s"/><text x="98" y="146">Jambles</text>
+            <circle class="ping" cx="160" cy="186" r="4" fill="#bdbdbd" style="--pd:.3s"/><text x="66" y="190">Saint-Désert</text>
+            <circle class="ping" cx="196" cy="262" r="4" fill="#bdbdbd" style="--pd:.9s"/><text x="150" y="284">Buxy</text>
+            <circle class="ping" cx="246" cy="262" r="4" fill="#bdbdbd" style="--pd:1.5s"/><text x="226" y="290">St-Germain-lès-Buxy</text>
+            <circle class="ping" cx="140" cy="250" r="4" fill="#bdbdbd" style="--pd:2.1s"/><text x="64" y="254">Sassangy</text>
           </g>
-          <circle cx="200" cy="200" r="16" fill="#f66706" opacity=".25"/>
+          <circle class="pulse" cx="200" cy="200" r="16" fill="#f66706"/>
           <circle cx="200" cy="200" r="8" fill="#f66706"/>
           <text x="214" y="214" fill="#f66706" font-family="Montserrat, sans-serif" font-weight="800" font-size="15">Rosey</text>
           <text x="200" y="396" text-anchor="middle" fill="#7d7d7d" font-family="Inter, sans-serif" font-size="11">Schéma indicatif</text>
         </svg>
       </div>
     </div>
+    <!-- Bandeau défilant des communes (dupliqué pour une boucle continue) -->
+    <div class="marquee" aria-label="Communes desservies">
+      <div class="marquee-track">
+        <ul>
+          <li class="main">Chalon-sur-Saône</li><li>Givry</li><li>Buxy</li><li>Saint-Marcel</li><li>Rosey</li><li>Saint-Germain-lès-Buxy</li><li>Saint-Désert</li><li>Jambles</li><li>Sassangy</li><li>Villeneuve-en-Montagne</li><li>Grand Chalon</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li class="main">Chalon-sur-Saône</li><li>Givry</li><li>Buxy</li><li>Saint-Marcel</li><li>Rosey</li><li>Saint-Germain-lès-Buxy</li><li>Saint-Désert</li><li>Jambles</li><li>Sassangy</li><li>Villeneuve-en-Montagne</li><li>Grand Chalon</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section-alt" id="faq">
+    <div class="container faq-wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2>Vous vous posez la question ?</h2>
+        <p>Les réponses aux questions qu'on nous pose le plus souvent. Pour le reste, écrivez-nous.</p>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Le devis est-il gratuit ?<span class="faq-ico"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+          <div class="faq-body"><p>Oui. Le devis est gratuit et sans engagement. Il est établi après une visite chez vous, et détaillé lot par lot : prestations, matériaux, quantités et prix.</p></div>
+        </details>
+        <details>
+          <summary>Pouvez-vous prendre en charge toute la rénovation ?<span class="faq-ico"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+          <div class="faq-body"><p>Oui, c'est notre spécialité : démolition, plâtrerie, isolation, électricité, plomberie, sols et murs, peinture. Vous avez un seul interlocuteur du début à la fin.</p></div>
+        </details>
+        <details>
+          <summary>Puis-je faire réaliser un seul métier, par exemple l'isolation ?<span class="faq-ico"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+          <div class="faq-body"><p>Oui. Chaque métier peut être réalisé seul : isolation des combles, électricité, salle de bain, peinture… Décrivez-nous votre projet dans le formulaire.</p></div>
+        </details>
+        <details>
+          <summary>Quelle TVA s'applique à mes travaux ?<span class="faq-ico"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+          <div class="faq-body"><p>Pour un logement de plus de 2 ans, la TVA peut être de 10&nbsp;% sur les travaux de rénovation et de 5,5&nbsp;% sur l'isolation. L'éligibilité de votre chantier est vérifiée lors du devis.</p></div>
+        </details>
+        <details>
+          <summary>Dans quelles communes intervenez-vous ?<span class="faq-ico"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+          <div class="faq-body"><p>À Chalon-sur-Saône et dans toute la Côte chalonnaise, dans un rayon d'environ 30 km autour de Rosey : Givry, Buxy, Saint-Marcel, Saint-Désert, Jambles… En cas de doute, demandez-nous.</p></div>
+        </details>
+      </div>
+    </div>
   </section>
 
   <!-- ============ CONTACT / DEVIS ============ -->
-  <section class="section section-alt" id="contact">
+  <section class="section" id="contact">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">Devis gratuit</span>
         <h2>Parlez-nous de votre projet</h2>
-        <p>Décrivez vos travaux en quelques lignes : nous revenons vers vous pour convenir d'une visite et établir votre devis détaillé, gratuitement et sans engagement.</p>
+        <p>Trois étapes rapides : nous revenons vers vous pour convenir d'une visite et établir votre devis détaillé, gratuitement et sans engagement.</p>
       </div>
       <div class="contact">
         <aside class="contact-card reveal">
@@ -408,7 +529,7 @@
           <ul class="contact-list">
             <!-- E-mail provisoire : à confirmer selon le nom de domaine retenu -->
             <li><span class="ico"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span><small>E-mail</small><a href="mailto:contact@joinaud-renovation.fr">contact@joinaud-renovation.fr</a></span></li>
-            <!-- Téléphone : à ajouter dès qu'il est fourni (et réactiver le bouton « Appeler ») -->
+            <!-- Téléphone : à ajouter dès qu'il est fourni (et ajouter un bouton « Appeler ») -->
             <li><span class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Téléphone</small><span class="pending">Bientôt disponible</span></span></li>
             <li><span class="ico"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span><small>Basé à</small>Rosey (71390), Côte chalonnaise</span></li>
             <li><span class="ico"><svg aria-hidden="true"><use href="#i-clock"/></svg></span><span><small>Réponse</small>Nous revenons vers vous rapidement</span></li>
@@ -416,82 +537,116 @@
         </aside>
 
         <form class="quote-form reveal" id="quote-form" novalidate>
-          <div class="form-grid">
-            <fieldset class="field full">
-              <legend>Votre projet <span class="req">*</span> <span class="hint">(plusieurs choix possibles)</span></legend>
-              <div class="choice-grid">
-                <label class="choice"><input type="checkbox" name="projet" value="Rénovation complète"> Rénovation complète</label>
-                <label class="choice"><input type="checkbox" name="projet" value="Démolition et déposes"> Démolition et déposes</label>
-                <label class="choice"><input type="checkbox" name="projet" value="Plâtrerie, cloisons, faux plafonds"> Plâtrerie, cloisons, faux plafonds</label>
-                <label class="choice"><input type="checkbox" name="projet" value="Isolation"> Isolation</label>
-                <label class="choice"><input type="checkbox" name="projet" value="Électricité"> Électricité</label>
-                <label class="choice"><input type="checkbox" name="projet" value="Plomberie"> Plomberie</label>
-                <label class="choice"><input type="checkbox" name="projet" value="Sols et murs, salle de bain"> Sols et murs, salle de bain</label>
-                <label class="choice"><input type="checkbox" name="projet" value="Peinture"> Peinture</label>
-              </div>
-            </fieldset>
+          <ol class="form-progress" aria-hidden="true">
+            <li class="active"><span>1</span>Projet</li>
+            <li><span>2</span>Détails</li>
+            <li><span>3</span>Coordonnées</li>
+          </ol>
+          <div class="form-bar" aria-hidden="true"><span></span></div>
+          <p class="visually-hidden" aria-live="polite" id="step-announce">Étape 1 sur 3 : votre projet</p>
 
-            <div class="field">
-              <label for="commune">Commune des travaux <span class="req">*</span></label>
-              <input type="text" id="commune" name="commune" autocomplete="address-level2" required>
-            </div>
-            <div class="field">
-              <label for="surface">Surface approximative <span class="hint">(m²)</span></label>
-              <input type="number" id="surface" name="surface" min="1" inputmode="numeric">
-            </div>
-            <div class="field">
-              <label for="delai">Début souhaité</label>
-              <select id="delai" name="delai">
-                <option value="">Choisir…</option>
-                <option>Dès que possible</option>
-                <option>Dans 1 à 3 mois</option>
-                <option>Dans 3 à 6 mois</option>
-                <option>Plus tard / je me renseigne</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="budget">Budget indicatif</label>
-              <select id="budget" name="budget">
-                <option value="">Choisir…</option>
-                <option>Moins de 5 000 €</option>
-                <option>5 000 à 15 000 €</option>
-                <option>15 000 à 40 000 €</option>
-                <option>Plus de 40 000 €</option>
-                <option>Je ne sais pas encore</option>
-              </select>
-            </div>
-            <div class="field full">
-              <label for="message">Description du projet <span class="req">*</span></label>
-              <textarea id="message" name="message" required placeholder="Ex. : maison des années 70, rénovation du rez-de-chaussée, nouvelles cloisons, isolation des murs, électricité à refaire…"></textarea>
-            </div>
-            <div class="field full">
-              <label for="photos">Photos de l'existant <span class="hint">(facultatif, 5 maximum)</span></label>
-              <div class="file-drop">Ajoutez quelques photos pour nous aider à comprendre votre projet.<br>
-                <input type="file" id="photos" name="photos" accept="image/*" multiple>
+          <!-- Étape 1 -->
+          <fieldset class="form-step active" data-step="1">
+            <legend class="visually-hidden">Étape 1 : votre projet</legend>
+            <div class="form-grid">
+              <fieldset class="field full">
+                <legend>Votre projet <span class="req">*</span> <span class="hint">(plusieurs choix possibles)</span></legend>
+                <div class="choice-grid">
+                  <label class="choice"><input type="checkbox" name="projet" value="Rénovation complète"> Rénovation complète</label>
+                  <label class="choice"><input type="checkbox" name="projet" value="Démolition et déposes"> Démolition et déposes</label>
+                  <label class="choice"><input type="checkbox" name="projet" value="Plâtrerie, cloisons, faux plafonds"> Plâtrerie, cloisons, faux plafonds</label>
+                  <label class="choice"><input type="checkbox" name="projet" value="Isolation"> Isolation</label>
+                  <label class="choice"><input type="checkbox" name="projet" value="Électricité"> Électricité</label>
+                  <label class="choice"><input type="checkbox" name="projet" value="Plomberie"> Plomberie</label>
+                  <label class="choice"><input type="checkbox" name="projet" value="Sols et murs, salle de bain"> Sols et murs, salle de bain</label>
+                  <label class="choice"><input type="checkbox" name="projet" value="Peinture"> Peinture</label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="commune">Commune des travaux <span class="req">*</span></label>
+                <input type="text" id="commune" name="commune" autocomplete="address-level2" required>
+              </div>
+              <div class="field">
+                <label for="surface">Surface approximative <span class="hint">(m²)</span></label>
+                <input type="number" id="surface" name="surface" min="1" inputmode="numeric">
               </div>
             </div>
-            <div class="field">
-              <label for="nom">Nom et prénom <span class="req">*</span></label>
-              <input type="text" id="nom" name="nom" autocomplete="name" required>
+          </fieldset>
+
+          <!-- Étape 2 -->
+          <fieldset class="form-step" data-step="2">
+            <legend class="visually-hidden">Étape 2 : les détails</legend>
+            <div class="form-grid">
+              <div class="field">
+                <label for="delai">Début souhaité</label>
+                <select id="delai" name="delai">
+                  <option value="">Choisir…</option>
+                  <option>Dès que possible</option>
+                  <option>Dans 1 à 3 mois</option>
+                  <option>Dans 3 à 6 mois</option>
+                  <option>Plus tard / je me renseigne</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="budget">Budget indicatif</label>
+                <select id="budget" name="budget">
+                  <option value="">Choisir…</option>
+                  <option>Moins de 5 000 €</option>
+                  <option>5 000 à 15 000 €</option>
+                  <option>15 000 à 40 000 €</option>
+                  <option>Plus de 40 000 €</option>
+                  <option>Je ne sais pas encore</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="message">Description du projet <span class="req">*</span></label>
+                <textarea id="message" name="message" required placeholder="Ex. : maison des années 70, rénovation du rez-de-chaussée, nouvelles cloisons, isolation des murs, électricité à refaire…"></textarea>
+              </div>
+              <div class="field full">
+                <label for="photos">Photos de l'existant <span class="hint">(facultatif, 5 maximum)</span></label>
+                <div class="file-drop">Ajoutez quelques photos pour nous aider à comprendre votre projet.<br>
+                  <input type="file" id="photos" name="photos" accept="image/*" multiple>
+                  <span class="file-count"></span>
+                </div>
+              </div>
             </div>
-            <div class="field">
-              <label for="email">E-mail <span class="req">*</span></label>
-              <input type="email" id="email" name="email" autocomplete="email" required>
+          </fieldset>
+
+          <!-- Étape 3 -->
+          <fieldset class="form-step" data-step="3">
+            <legend class="visually-hidden">Étape 3 : vos coordonnées</legend>
+            <div class="form-grid">
+              <div class="field">
+                <label for="nom">Nom et prénom <span class="req">*</span></label>
+                <input type="text" id="nom" name="nom" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email">E-mail <span class="req">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="tel">Téléphone</label>
+                <input type="tel" id="tel" name="tel" autocomplete="tel">
+              </div>
+              <div class="field full">
+                <label class="consent"><input type="checkbox" id="consent" name="consent" required>
+                  <span>J'accepte que mes informations soient utilisées pour être recontacté au sujet de ma demande de devis. Elles ne sont jamais cédées à des tiers. <a href="mentions-legales.html#confidentialite">En savoir plus</a>. <span class="req">*</span></span></label>
+              </div>
             </div>
-            <div class="field">
-              <label for="tel">Téléphone</label>
-              <input type="tel" id="tel" name="tel" autocomplete="tel">
-            </div>
-            <div class="field full">
-              <label class="consent"><input type="checkbox" id="consent" name="consent" required>
-                <span>J'accepte que mes informations soient utilisées pour être recontacté au sujet de ma demande de devis. Elles ne sont jamais cédées à des tiers. <a href="mentions-legales.html#confidentialite">En savoir plus</a>. <span class="req">*</span></span></label>
-            </div>
-          </div>
+          </fieldset>
+
           <div class="form-actions">
-            <button class="btn btn-primary" type="submit">Envoyer ma demande <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <button class="btn btn-ghost-dark form-prev" type="button" hidden><svg aria-hidden="true"><use href="#i-back"/></svg> Retour</button>
+            <button class="btn btn-primary form-next" type="button">Continuer <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <button class="btn btn-primary form-submit" type="submit" hidden>Envoyer ma demande <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
             <small>Devis gratuit et sans engagement.</small>
           </div>
           <div class="form-status" role="status" aria-live="polite"></div>
+          <div class="form-success" hidden>
+            <div class="success-check"><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>
+            <h3>Merci, votre demande est bien partie !</h3>
+            <p>Nous revenons vers vous rapidement pour convenir d'une visite.</p>
+          </div>
         </form>
       </div>
     </div>
@@ -520,6 +675,7 @@
         <li><a href="#a-propos">À propos</a></li>
         <li><a href="#realisations">Réalisations</a></li>
         <li><a href="#zone">Zone d'intervention</a></li>
+        <li><a href="#faq">Questions fréquentes</a></li>
         <li><a href="#contact">Demander un devis</a></li>
       </ul>
     </div>
@@ -536,6 +692,12 @@
     <span><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#confidentialite">Confidentialité</a></span>
   </div>
 </footer>
+
+<!-- Retour en haut, avec anneau de progression de lecture -->
+<a class="to-top" href="#accueil" aria-label="Revenir en haut de la page">
+  <svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/></svg>
+  <svg class="to-top-arrow" aria-hidden="true"><use href="#i-up"/></svg>
+</a>
 
 <!-- Barre d'action fixe sur mobile. Ajouter un bouton « Appeler » quand le numéro sera fourni. -->
 <div class="mobile-cta">

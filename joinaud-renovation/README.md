@@ -10,7 +10,7 @@ site/
   index.html              page d'accueil (toutes les rubriques)
   mentions-legales.html   mentions légales + politique de confidentialité
   assets/css/style.css    charte orange #F66706 / noir
-  assets/js/main.js       menu mobile, avant/après, formulaire, animations
+  assets/js/main.js       animations, composeur de projet, formulaire en 3 étapes, avant/après
   assets/img/             logo détouré (extrait du devis), favicons
   assets/fonts/           Montserrat + Inter hébergées localement (licence SIL OFL)
 apercu.html               version tout-en-un pour la prévisualisation (générée)
